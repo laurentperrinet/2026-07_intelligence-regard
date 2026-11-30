@@ -25,8 +25,8 @@ header-includes: |
   <meta name="dc.date" content="2026-11-18" />
   <meta name="citation_publication_date" content="2026-11-18" />
   <meta property="article:published_time" content="2026-11-18" />
-  <meta name="dc.modified" content="2026-11-18T15:02:40+00:00" />
-  <meta property="article:modified_time" content="2026-11-18T15:02:40+00:00" />
+  <meta name="dc.modified" content="2026-11-30T15:32:47+00:00" />
+  <meta property="article:modified_time" content="2026-11-30T15:32:47+00:00" />
   <meta name="dc.language" content="fr-FR" />
   <meta name="citation_language" content="fr-FR" />
   <meta name="dc.relation.ispartof" content="Manubot" />
@@ -42,9 +42,9 @@ header-includes: |
   <meta name="citation_fulltext_html_url" content="https://laurentperrinet.github.io/2026-07_intelligence-regard/" />
   <meta name="citation_pdf_url" content="https://laurentperrinet.github.io/2026-07_intelligence-regard/manuscript.pdf" />
   <link rel="alternate" type="application/pdf" href="https://laurentperrinet.github.io/2026-07_intelligence-regard/manuscript.pdf" />
-  <link rel="alternate" type="text/html" href="https://laurentperrinet.github.io/2026-07_intelligence-regard/v/92d9caa0aff444f2735ee69d81183399dfd966a8/" />
-  <meta name="manubot_html_url_versioned" content="https://laurentperrinet.github.io/2026-07_intelligence-regard/v/92d9caa0aff444f2735ee69d81183399dfd966a8/" />
-  <meta name="manubot_pdf_url_versioned" content="https://laurentperrinet.github.io/2026-07_intelligence-regard/v/92d9caa0aff444f2735ee69d81183399dfd966a8/manuscript.pdf" />
+  <link rel="alternate" type="text/html" href="https://laurentperrinet.github.io/2026-07_intelligence-regard/v/b9cea474b4897c530b4ecfd1b497961f6f4cabf3/" />
+  <meta name="manubot_html_url_versioned" content="https://laurentperrinet.github.io/2026-07_intelligence-regard/v/b9cea474b4897c530b4ecfd1b497961f6f4cabf3/" />
+  <meta name="manubot_pdf_url_versioned" content="https://laurentperrinet.github.io/2026-07_intelligence-regard/v/b9cea474b4897c530b4ecfd1b497961f6f4cabf3/manuscript.pdf" />
   <meta property="og:type" content="article" />
   <meta property="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/png" sizes="192x192" href="https://manubot.org/favicon-192x192.png" />
@@ -66,12 +66,13 @@ manubot-clear-requests-cache: false
 
 <small><em>
 This manuscript
-([permalink](https://laurentperrinet.github.io/2026-07_intelligence-regard/v/92d9caa0aff444f2735ee69d81183399dfd966a8/))
+([permalink](https://laurentperrinet.github.io/2026-07_intelligence-regard/v/b9cea474b4897c530b4ecfd1b497961f6f4cabf3/))
 was automatically generated
-from [laurentperrinet/2026-07_intelligence-regard@92d9caa](https://github.com/laurentperrinet/2026-07_intelligence-regard/tree/92d9caa0aff444f2735ee69d81183399dfd966a8)
-on November 18, 2026.
+from [laurentperrinet/2026-07_intelligence-regard@b9cea47](https://github.com/laurentperrinet/2026-07_intelligence-regard/tree/b9cea474b4897c530b4ecfd1b497961f6f4cabf3)
+on November 30, 2026.
 </em></small>
 
+Published: November 18, 2026
 
 
 ## Auteur
